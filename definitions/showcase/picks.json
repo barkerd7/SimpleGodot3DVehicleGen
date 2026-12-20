@@ -1,0 +1,265 @@
+{
+  "picks": {
+    "box_truck": [
+      {
+        "family": "American",
+        "score": 0.885,
+        "seed": 26.0,
+        "variation": 1.8
+      },
+      {
+        "family": "European",
+        "score": 0.881,
+        "seed": 47.0,
+        "variation": 1.8
+      },
+      {
+        "family": "Neutral",
+        "score": 0.881,
+        "seed": 32.0,
+        "variation": 1.8
+      }
+    ],
+    "compact_sedan": [
+      {
+        "family": "European",
+        "score": 0.998,
+        "seed": 51.0,
+        "variation": 1.0
+      },
+      {
+        "family": "Japanese",
+        "score": 0.994,
+        "seed": 56.0,
+        "variation": 1.8
+      },
+      {
+        "family": "Japanese",
+        "score": 0.99,
+        "seed": 17.0,
+        "variation": 1.8
+      }
+    ],
+    "compact_suv": [
+      {
+        "family": "Japanese",
+        "score": 1.0,
+        "seed": 60,
+        "variation": 1.0
+      },
+      {
+        "family": "Japanese",
+        "score": 0.984,
+        "seed": 53,
+        "variation": 1.8
+      },
+      {
+        "family": "American",
+        "score": 0.975,
+        "seed": 34,
+        "variation": 1.4
+      }
+    ],
+    "coupe": [
+      {
+        "family": "European",
+        "score": 1.0,
+        "seed": 55.0,
+        "variation": 1.4
+      },
+      {
+        "family": "European",
+        "score": 0.992,
+        "seed": 47.0,
+        "variation": 1.8
+      },
+      {
+        "family": "Neutral",
+        "score": 0.991,
+        "seed": 20.0,
+        "variation": 1.8
+      }
+    ],
+    "fullsize_sedan": [
+      {
+        "family": "Japanese",
+        "score": 0.936,
+        "seed": 49.0,
+        "variation": 1.4
+      },
+      {
+        "family": "European",
+        "score": 0.916,
+        "seed": 59.0,
+        "variation": 1.8
+      },
+      {
+        "family": "European",
+        "score": 0.891,
+        "seed": 3.0,
+        "variation": 1.0
+      }
+    ],
+    "fullsize_suv": [
+      {
+        "family": "Japanese",
+        "score": 0.982,
+        "seed": 29,
+        "variation": 1.8
+      },
+      {
+        "family": "American",
+        "score": 0.972,
+        "seed": 24,
+        "variation": 1.0
+      },
+      {
+        "family": "American",
+        "score": 0.97,
+        "seed": 52,
+        "variation": 1.4
+      }
+    ],
+    "hatchback": [
+      {
+        "family": "European",
+        "score": 1.0,
+        "seed": 3.0,
+        "variation": 1.0
+      },
+      {
+        "family": "Japanese",
+        "score": 0.991,
+        "seed": 13.0,
+        "variation": 1.4
+      },
+      {
+        "family": "Neutral",
+        "score": 0.99,
+        "seed": 4.0,
+        "variation": 1.4
+      }
+    ],
+    "pickup": [
+      {
+        "family": "Japanese",
+        "score": 1.0,
+        "seed": 17.0,
+        "variation": 1.8
+      },
+      {
+        "family": "European",
+        "score": 0.988,
+        "seed": 55.0,
+        "variation": 1.4
+      },
+      {
+        "family": "American",
+        "score": 0.98,
+        "seed": 2.0,
+        "variation": 1.8
+      }
+    ],
+    "sedan": [
+      {
+        "family": "European",
+        "score": 0.993,
+        "seed": 59.0,
+        "variation": 1.8
+      },
+      {
+        "family": "Japanese",
+        "score": 0.988,
+        "seed": 41.0,
+        "variation": 1.8
+      },
+      {
+        "family": "European",
+        "score": 0.975,
+        "seed": 3.0,
+        "variation": 1.0
+      }
+    ],
+    "sports_car": [
+      {
+        "family": "European",
+        "score": 0.953,
+        "seed": 47.0,
+        "variation": 1.8
+      },
+      {
+        "family": "European",
+        "score": 0.94,
+        "seed": 35.0,
+        "variation": 1.8
+      },
+      {
+        "family": "Japanese",
+        "score": 0.938,
+        "seed": 1.0,
+        "variation": 1.4
+      }
+    ],
+    "suv": [
+      {
+        "family": "Neutral",
+        "score": 0.992,
+        "seed": 4,
+        "variation": 1.4
+      },
+      {
+        "family": "Japanese",
+        "score": 0.98,
+        "seed": 21,
+        "variation": 1.0
+      },
+      {
+        "family": "Neutral",
+        "score": 0.98,
+        "seed": 52,
+        "variation": 1.4
+      }
+    ],
+    "van": [
+      {
+        "family": "Japanese",
+        "score": 1.0,
+        "seed": 37,
+        "variation": 1.4
+      },
+      {
+        "family": "American",
+        "score": 1.0,
+        "seed": 38,
+        "variation": 1.8
+      },
+      {
+        "family": "European",
+        "score": 1.0,
+        "seed": 59,
+        "variation": 1.8
+      }
+    ],
+    "wagon": [
+      {
+        "family": "Japanese",
+        "score": 0.987,
+        "seed": 13,
+        "variation": 1.4
+      },
+      {
+        "family": "European",
+        "score": 0.961,
+        "seed": 39,
+        "variation": 1.0
+      },
+      {
+        "family": "Neutral",
+        "score": 0.942,
+        "seed": 24,
+        "variation": 1.0
+      }
+    ]
+  },
+  "rejected": []
+}

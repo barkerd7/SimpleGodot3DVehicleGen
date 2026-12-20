@@ -1,0 +1,16 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Editor plugins installed per machine
+addons/fennara/
+.fennara/
+
+# Generated output (regenerable from definitions)
+generated/cache/
+test_output/
+generated/exports/
+
+# Office/Windows temp files left when a locked DLL is replaced
+~*.TMP
+*.tmp

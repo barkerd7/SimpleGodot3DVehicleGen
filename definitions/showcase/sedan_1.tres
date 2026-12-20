@@ -1,0 +1,282 @@
+[gd_resource type="Resource" script_class="VehicleDefinition" format=3]
+
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_appearance.gd" id="1_y8qy5"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_body_profile.gd" id="2_n08er"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_design_language.gd" id="3_j7yur"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_dimensions.gd" id="4_aqni8"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_exterior_spec.gd" id="5_voera"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_generation_settings.gd" id="6_injm1"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_interior_spec.gd" id="7_b8x7v"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vehicle_definition.gd" id="8_o2446"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_feature_line.gd" id="9_g7djd"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_surface_design.gd" id="10_0sjmx"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_variation_rule.gd" id="11_2dl3b"]
+[ext_resource type="Script" path="res://vehicle_gen/definition/vg_wheel_spec.gd" id="12_ow3rb"]
+
+[sub_resource type="Resource" id="Resource_hokla"]
+script = ExtResource("1_y8qy5")
+
+[sub_resource type="Resource" id="Resource_25fbu"]
+script = ExtResource("2_n08er")
+hood_start = 0.03
+cowl = 0.305
+roof_front = 0.49
+roof_rear = 0.705
+deck_front = 0.835
+a_pillar_lag = 0.09
+c_pillar_lag = 0.1
+nose_height = 0.36
+hood_front_height = 0.54
+cowl_height = 0.65
+beltline_height = 0.63
+beltline_rise = 0.06
+deck_height = 0.72
+tail_height = 0.665
+front_bumper_bottom = 0.17
+rear_bumper_bottom = 0.21
+front_face_width = 0.78
+front_plan_radius = 0.36
+rear_plan_radius = 0.24
+roof_crown = 0.03
+nose_radius = 0.03
+cowl_radius = 0.08
+roof_front_radius = 0.48
+roof_rear_radius = 0.48
+deck_front_radius = 0.08
+tail_radius = 0.09
+bumper_height = 0.23
+bumper_protrusion = 0.025
+face_bulge = 0.035
+side_glass_start = 0.3
+c_pillar_width = 0.3
+
+[sub_resource type="Resource" id="Resource_bhsek"]
+script = ExtResource("3_j7yur")
+family = 3
+greenhouse_height = 0.25
+hood_length = 0.72
+roof_curvature = 0.55
+rear_character = 0.55
+shoulder_prominence = 0.9
+fender_definition = 0.8
+corner_treatment = 0.85
+hood_character = 0.75
+surface_complexity = 0.75
+aggressiveness = 0.65
+
+[sub_resource type="Resource" id="Resource_3gyu8"]
+script = ExtResource("4_aqni8")
+length = 4.82
+width = 1.8
+wheelbase = 2.72
+front_overhang = 0.97
+track_front = 1.55
+track_rear = 1.54
+
+[sub_resource type="Resource" id="Resource_5enbc"]
+script = ExtResource("5_voera")
+headlight_height = 0.14
+taillight_width = 0.42
+taillight_height = 0.16
+
+[sub_resource type="Resource" id="Resource_de6sj"]
+script = ExtResource("6_injm1")
+random_seed = 59
+variation_intensity = 1.8
+
+[sub_resource type="Resource" id="Resource_sfxsm"]
+script = ExtResource("7_b8x7v")
+
+[sub_resource type="Resource" id="Resource_6bakk"]
+script = ExtResource("9_g7djd")
+kind = 1
+height_start = 0.86
+height_end = 0.9
+s_start = 0.06
+s_end = 0.95
+fade = 0.35
+width = 0.02
+sharpness = 0.7
+
+[sub_resource type="Resource" id="Resource_l3u33"]
+script = ExtResource("9_g7djd")
+kind = 2
+height_start = 0.36
+height_end = 0.38
+s_start = 0.3
+s_end = 0.74
+fade = 0.25
+depth = 0.005
+width = 0.03
+sharpness = 0.6
+
+[sub_resource type="Resource" id="Resource_2felh"]
+script = ExtResource("10_0sjmx")
+crowned = true
+door_rocker_tuck = 0.065
+fender_belt_tuck = 0.03
+door_belt_tuck = 0.045
+fender_max_width_position = 0.5
+door_max_width_position = 0.56
+quarter_max_width_position = 0.55
+fender_flatness = 0.25
+door_flatness = 0.4
+quarter_flatness = 0.3
+front_fender_swell = 0.012
+rear_haunch_swell = 0.015
+swell_at_belt = 0.4
+fender_top_sharpness = 0.55
+deck_shoulder_sharpness = 0.5
+hood_bulge = 0.008
+hood_crease_depth = 0.004
+arch_lip = 0.008
+feature_lines = Array[ExtResource("9_g7djd")]([SubResource("Resource_6bakk"), SubResource("Resource_l3u33")])
+
+[sub_resource type="Resource" id="Resource_dsfa1"]
+script = ExtResource("11_2dl3b")
+target = "dimensions:length"
+min_value = -0.08
+max_value = 0.1
+weights = PackedFloat32Array()
+stream = "proportions"
+
+[sub_resource type="Resource" id="Resource_qyx3m"]
+script = ExtResource("11_2dl3b")
+target = "dimensions:wheelbase"
+min_value = -0.04
+max_value = 0.05
+weights = PackedFloat32Array()
+stream = "proportions"
+
+[sub_resource type="Resource" id="Resource_whf2i"]
+script = ExtResource("11_2dl3b")
+target = "dimensions:height"
+min_value = -0.03
+max_value = 0.03
+weights = PackedFloat32Array()
+stream = "proportions"
+
+[sub_resource type="Resource" id="Resource_hi5lv"]
+script = ExtResource("11_2dl3b")
+target = "body:roof_width"
+min_value = -0.02
+max_value = 0.015
+weights = PackedFloat32Array()
+stream = "proportions"
+
+[sub_resource type="Resource" id="Resource_cll83"]
+script = ExtResource("11_2dl3b")
+target = "body:roof_rear"
+min_value = -0.012
+max_value = 0.012
+weights = PackedFloat32Array()
+stream = "proportions"
+
+[sub_resource type="Resource" id="Resource_sykhm"]
+script = ExtResource("11_2dl3b")
+target = "body:deck_height"
+min_value = -0.015
+max_value = 0.015
+weights = PackedFloat32Array()
+stream = "proportions"
+
+[sub_resource type="Resource" id="Resource_w8t32"]
+script = ExtResource("11_2dl3b")
+target = "body:beltline_height"
+min_value = -0.01
+max_value = 0.012
+weights = PackedFloat32Array()
+stream = "proportions"
+
+[sub_resource type="Resource" id="Resource_s21lm"]
+script = ExtResource("11_2dl3b")
+target = "wheels:rim_design"
+mode = 2
+choices = [0, 1, 2, 4, 6]
+weights = PackedFloat32Array()
+stream = "wheels"
+
+[sub_resource type="Resource" id="Resource_xx8dn"]
+script = ExtResource("11_2dl3b")
+target = "wheels:rim_diameter_in"
+mode = 2
+choices = [15, 16, 16, 17]
+weights = PackedFloat32Array()
+stream = "wheels"
+
+[sub_resource type="Resource" id="Resource_dtxt0"]
+script = ExtResource("11_2dl3b")
+target = "appearance:paint_color"
+mode = 2
+choices = [Color(0.55, 0.06, 0.07, 1), Color(0.08, 0.12, 0.25, 1), Color(0.6, 0.62, 0.64, 1), Color(0.05, 0.05, 0.055, 1), Color(0.9, 0.9, 0.88, 1), Color(0.2, 0.28, 0.22, 1), Color(0.42, 0.44, 0.47, 1), Color(0.55, 0.45, 0.3, 1)]
+weights = PackedFloat32Array()
+stream = "paint"
+
+[sub_resource type="Resource" id="Resource_pc7a3"]
+script = ExtResource("11_2dl3b")
+target = "appearance:paint_color"
+mode = 3
+max_value = 0.15
+weights = PackedFloat32Array()
+stream = "paint_jitter"
+
+[sub_resource type="Resource" id="Resource_gsbxk"]
+script = ExtResource("11_2dl3b")
+target = "appearance:paint_finish"
+mode = 2
+choices = [0, 1, 1, 2]
+weights = PackedFloat32Array()
+stream = "paint"
+
+[sub_resource type="Resource" id="Resource_abqwv"]
+script = ExtResource("11_2dl3b")
+target = "appearance:upholstery_color"
+mode = 2
+choices = [Color(0.3, 0.29, 0.28, 1), Color(0.55, 0.5, 0.42, 1), Color(0.12, 0.12, 0.13, 1), Color(0.32, 0.2, 0.14, 1)]
+weights = PackedFloat32Array()
+stream = "interior"
+
+[sub_resource type="Resource" id="Resource_qu8ur"]
+script = ExtResource("11_2dl3b")
+target = "exterior:grille_style"
+mode = 2
+choices = [0, 1, 3]
+weights = PackedFloat32Array()
+stream = "trim"
+
+[sub_resource type="Resource" id="Resource_hjnwx"]
+script = ExtResource("11_2dl3b")
+target = "exterior:chrome_window_trim"
+mode = 2
+choices = [false, false, true]
+weights = PackedFloat32Array()
+stream = "trim"
+
+[sub_resource type="Resource" id="Resource_jvhsb"]
+script = ExtResource("11_2dl3b")
+target = "exterior:headlight_width"
+mode = 1
+min_value = -0.08
+max_value = 0.08
+weights = PackedFloat32Array()
+stream = "lights"
+
+[sub_resource type="Resource" id="Resource_j156e"]
+script = ExtResource("12_ow3rb")
+tire_width_mm = 205
+aspect_ratio = 60
+rim_diameter_in = 16
+
+[resource]
+script = ExtResource("8_o2446")
+display_name = "Mid-size Sedan"
+dimensions = SubResource("Resource_3gyu8")
+body = SubResource("Resource_25fbu")
+surface = SubResource("Resource_2felh")
+design = SubResource("Resource_bhsek")
+wheels = SubResource("Resource_j156e")
+exterior = SubResource("Resource_5enbc")
+interior = SubResource("Resource_sfxsm")
+appearance = SubResource("Resource_hokla")
+generation = SubResource("Resource_de6sj")
+variation_rules = Array[ExtResource("11_2dl3b")]([SubResource("Resource_dsfa1"), SubResource("Resource_qyx3m"), SubResource("Resource_whf2i"), SubResource("Resource_hi5lv"), SubResource("Resource_cll83"), SubResource("Resource_sykhm"), SubResource("Resource_w8t32"), SubResource("Resource_s21lm"), SubResource("Resource_xx8dn"), SubResource("Resource_dtxt0"), SubResource("Resource_pc7a3"), SubResource("Resource_gsbxk"), SubResource("Resource_abqwv"), SubResource("Resource_qu8ur"), SubResource("Resource_hjnwx"), SubResource("Resource_jvhsb")])

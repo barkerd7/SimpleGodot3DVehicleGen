@@ -1,0 +1,462 @@
+{
+ "about": "Real vehicles per class, for tools/realism_probe.gd. All lengths in metres.",
+ "published_note": "published = figures found in web search results on 2026-12-16 (search summaries, not factory drawings), converted from inches. Width is without mirrors where the source says so. A value that no source gave is left out, never guessed.",
+ "estimated_note": "estimated = judgement ranges for what no spec sheet lists (angles, glass heights, bows). General automotive knowledge, NOT measured from any car. Treat a miss as a prompt to look at the render and photos, not as proof. Correct a range when better evidence turns up, and say so.",
+ "published": {
+  "sedan": [
+   {
+    "model": "2002 Toyota Camry",
+    "wheelbase": 2.72,
+    "length": 4.806,
+    "width": 1.796,
+    "height": 1.481,
+    "track_front": 1.544,
+    "track_rear": 1.534,
+    "ground_clearance": 0.142,
+    "tire_diameter": 0.664,
+    "source": "edmunds.com, kbb.com, cars.com"
+   },
+   {
+    "model": "2003 Honda Accord sedan",
+    "wheelbase": 2.741,
+    "length": 4.813,
+    "width": 1.816,
+    "height": 1.45,
+    "track_front": 1.552,
+    "track_rear": 1.554,
+    "source": "hondanews.com"
+   }
+  ],
+  "compact_sedan": [
+   {
+    "model": "2003 Honda Civic sedan",
+    "wheelbase": 2.619,
+    "length": 4.455,
+    "width": 1.715,
+    "height": 1.44,
+    "source": "truedelta.com"
+   },
+   {
+    "model": "2003 Toyota Corolla",
+    "wheelbase": 2.601,
+    "length": 4.529,
+    "width": 1.699,
+    "height": 1.463,
+    "source": "truedelta.com, autopadre.com, velocityjournal.com",
+    "note": "sources give height 57.5 to 58.5 in"
+   }
+  ],
+  "fullsize_sedan": [
+   {
+    "model": "2003 Ford Crown Victoria",
+    "wheelbase": 2.913,
+    "length": 5.385,
+    "width": 1.986,
+    "height": 1.443,
+    "track_front": 1.61,
+    "track_rear": 1.666,
+    "tire_diameter": 0.676,
+    "source": "edmunds.com"
+   }
+  ],
+  "hatchback": [
+   {
+    "model": "2003 Ford Focus hatchback",
+    "wheelbase": 2.615,
+    "length": 4.152,
+    "width": 1.699,
+    "height": 1.43,
+    "source": "carsguide.com.au"
+   }
+  ],
+  "wagon": [
+   {
+    "model": "2003 Volvo V70",
+    "wheelbase": 2.756,
+    "length": 4.709,
+    "width": 1.803,
+    "height": 1.466,
+    "source": "iseecars.com, truedelta.com"
+   },
+   {
+    "model": "2003 Ford Taurus wagon",
+    "wheelbase": 2.756,
+    "length": 5.019,
+    "width": 1.854,
+    "height": 1.468,
+    "source": "iseecars.com, truedelta.com",
+    "note": "sources give height 56.1 to 57.8 in"
+   }
+  ],
+  "coupe": [
+   {
+    "model": "2003 Honda Accord coupe",
+    "wheelbase": 2.67,
+    "length": 4.765,
+    "width": 1.811,
+    "height": 1.415,
+    "source": "hondanews.com"
+   },
+   {
+    "model": "2003 Acura RSX",
+    "wheelbase": 2.57,
+    "length": 4.369,
+    "width": 1.725,
+    "height": 1.397,
+    "track_front": 1.499,
+    "track_rear": 1.499,
+    "source": "cars.com, conceptcarz.com"
+   }
+  ],
+  "sports_car": [
+   {
+    "model": "2003 Ford Mustang GT",
+    "wheelbase": 2.573,
+    "length": 4.653,
+    "width": 1.857,
+    "height": 1.349,
+    "track_front": 1.529,
+    "track_rear": 1.539,
+    "tire_diameter": 0.652,
+    "source": "edmunds.com"
+   }
+  ],
+  "suv": [
+   {
+    "model": "2003 Ford Explorer",
+    "wheelbase": 2.891,
+    "length": 4.813,
+    "width": 1.831,
+    "height": 1.814,
+    "track_front": 1.547,
+    "track_rear": 1.554,
+    "ground_clearance": 0.216,
+    "source": "ford-trucks.com, truedelta.com"
+   },
+   {
+    "model": "2003 Chevrolet TrailBlazer",
+    "wheelbase": 2.87,
+    "length": 4.872,
+    "width": 1.895,
+    "height": 1.892,
+    "ground_clearance": 0.203,
+    "source": "autoblog.com, kbb.com",
+    "note": "height probably includes the roof rack"
+   }
+  ],
+  "compact_suv": [
+   {
+    "model": "2003 Subaru Forester (US)",
+    "wheelbase": 2.525,
+    "length": 4.45,
+    "width": 1.73,
+    "height": 1.651,
+    "track_front": 1.496,
+    "track_rear": 1.486,
+    "ground_clearance": 0.191,
+    "source": "autoblog.com, carexpert.com.au",
+    "note": "height includes roof rails; 62.6 in without"
+   },
+   {
+    "model": "2003 Honda CR-V (US)",
+    "wheelbase": 2.619,
+    "length": 4.536,
+    "width": 1.783,
+    "height": 1.681,
+    "ground_clearance": 0.206,
+    "source": "autoblog.com"
+   }
+  ],
+  "fullsize_suv": [
+   {
+    "model": "2003 Chevrolet Tahoe",
+    "wheelbase": 2.946,
+    "length": 5.001,
+    "width": 2.002,
+    "height": 1.9,
+    "track_front": 1.651,
+    "tire_diameter": 0.777,
+    "source": "decodethis.com, truedelta.com",
+    "note": "198.8 in long with the rear bumper step"
+   }
+  ],
+  "pickup": [
+   {
+    "model": "2003 Ford F-150 regular cab, 6.5 ft bed",
+    "wheelbase": 3.048,
+    "length": 5.263,
+    "width": 1.989,
+    "height": 1.854,
+    "track_rear": 1.661,
+    "source": "edmunds.com, autoblog.com, cars.com",
+    "note": "height 73 to 76 in depending on drivetrain"
+   },
+   {
+    "model": "2003 Dodge Ram 1500 regular cab, 6.25 ft bed",
+    "wheelbase": 3.061,
+    "length": 5.276,
+    "width": 2.029,
+    "height": 1.89,
+    "source": "edmunds.com, autoblog.com"
+   }
+  ],
+  "van": [
+   {
+    "model": "2003 Dodge Grand Caravan",
+    "wheelbase": 3.03,
+    "length": 5.093,
+    "width": 1.996,
+    "height": 1.75,
+    "track_front": 1.6,
+    "track_rear": 1.626,
+    "source": "iseecars.com, autoblog.com"
+   },
+   {
+    "model": "2003 Honda Odyssey (US)",
+    "wheelbase": 3,
+    "length": 5.11,
+    "width": 1.92,
+    "height": 1.77,
+    "track_front": 1.676,
+    "track_rear": 1.676,
+    "source": "iseecars.com, cars.com"
+   }
+  ],
+  "box_truck": [
+   {
+    "model": "Ford E-350 cutaway DRW, 158 in wheelbase (2021 sheet)",
+    "wheelbase": 4.013,
+    "length": 6.632,
+    "track_front": 1.763,
+    "track_rear": 1.915,
+    "source": "media.ford.com, iseecars.com",
+    "note": "chassis only, later model year; no published box or cab size found"
+   }
+  ]
+ },
+ "estimated": {
+  "sedan": {
+   "windshield_deg": [26, 34],
+   "backlight_deg": [22, 36],
+   "hood_deg": [3, 10],
+   "tumblehome_deg": [18, 30],
+   "dash_to_axle_m": [0.25, 0.65],
+   "cowl_share": [0.27, 0.34],
+   "greenhouse_share": [0.46, 0.56],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.36, 0.46],
+   "tire_height_share": [0.42, 0.48],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "compact_sedan": {
+   "windshield_deg": [26, 34],
+   "backlight_deg": [22, 36],
+   "hood_deg": [3, 10],
+   "tumblehome_deg": [18, 30],
+   "dash_to_axle_m": [0.25, 0.65],
+   "cowl_share": [0.27, 0.34],
+   "greenhouse_share": [0.46, 0.56],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.38, 0.48],
+   "tire_height_share": [0.42, 0.48],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "wagon": {
+   "windshield_deg": [26, 34],
+   "backlight_deg": [40, 65],
+   "hood_deg": [3, 10],
+   "tumblehome_deg": [18, 30],
+   "dash_to_axle_m": [0.25, 0.65],
+   "cowl_share": [0.27, 0.34],
+   "greenhouse_share": [0.6, 0.72],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.36, 0.46],
+   "tire_height_share": [0.42, 0.48],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "hatchback": {
+   "windshield_deg": [26, 34],
+   "backlight_deg": [35, 65],
+   "hood_deg": [3, 10],
+   "tumblehome_deg": [18, 30],
+   "dash_to_axle_m": [0.25, 0.65],
+   "cowl_share": [0.27, 0.34],
+   "greenhouse_share": [0.58, 0.7],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.36, 0.46],
+   "tire_height_share": [0.42, 0.48],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "fullsize_sedan": {
+   "windshield_deg": [28, 38],
+   "backlight_deg": [26, 42],
+   "hood_deg": [3, 10],
+   "tumblehome_deg": [16, 26],
+   "dash_to_axle_m": [0.5, 0.85],
+   "cowl_share": [0.3, 0.36],
+   "greenhouse_share": [0.46, 0.56],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.36, 0.46],
+   "tire_height_share": [0.42, 0.48],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "coupe": {
+   "windshield_deg": [25, 32],
+   "backlight_deg": [18, 30],
+   "hood_deg": [3, 10],
+   "tumblehome_deg": [18, 30],
+   "dash_to_axle_m": [0.25, 0.65],
+   "cowl_share": [0.27, 0.34],
+   "greenhouse_share": [0.46, 0.56],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.32, 0.42],
+   "tire_height_share": [0.42, 0.48],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "sports_car": {
+   "windshield_deg": [25, 32],
+   "backlight_deg": [16, 30],
+   "hood_deg": [3, 10],
+   "tumblehome_deg": [18, 30],
+   "dash_to_axle_m": [0.5, 0.95],
+   "cowl_share": [0.31, 0.39],
+   "greenhouse_share": [0.46, 0.56],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.28, 0.4],
+   "tire_height_share": [0.46, 0.54],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "suv": {
+   "windshield_deg": [34, 46],
+   "backlight_deg": [62, 82],
+   "hood_deg": [2, 8],
+   "tumblehome_deg": [10, 22],
+   "dash_to_axle_m": [0.25, 0.65],
+   "cowl_share": [0.25, 0.33],
+   "greenhouse_share": [0.62, 0.74],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.42, 0.56],
+   "tire_height_share": [0.4, 0.46],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "van": {
+   "windshield_deg": [24, 34],
+   "backlight_deg": [62, 82],
+   "hood_deg": [8, 20],
+   "tumblehome_deg": [8, 20],
+   "dash_to_axle_m": [-0.15, 0.3],
+   "cowl_share": [0.16, 0.24],
+   "greenhouse_share": [0.72, 0.84],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.46, 0.62],
+   "tire_height_share": [0.36, 0.42],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "pickup": {
+   "windshield_deg": [36, 48],
+   "backlight_deg": [75, 95],
+   "hood_deg": [1, 7],
+   "tumblehome_deg": [12, 24],
+   "dash_to_axle_m": [0.25, 0.65],
+   "cowl_share": [0.24, 0.31],
+   "greenhouse_share": [0.22, 0.34],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.4, 0.54],
+   "tire_height_share": [0.39, 0.46],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "box_truck": {
+   "windshield_deg": [38, 55],
+   "tumblehome_deg": [6, 18],
+   "side_glass_m": [0.45, 0.65],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "compact_suv": {
+   "windshield_deg": [30, 42],
+   "backlight_deg": [62, 82],
+   "hood_deg": [2, 8],
+   "tumblehome_deg": [10, 22],
+   "dash_to_axle_m": [0.25, 0.65],
+   "cowl_share": [0.25, 0.33],
+   "greenhouse_share": [0.62, 0.74],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.42, 0.54],
+   "tire_height_share": [0.4, 0.46],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  },
+  "fullsize_suv": {
+   "windshield_deg": [34, 46],
+   "backlight_deg": [62, 82],
+   "hood_deg": [2, 8],
+   "tumblehome_deg": [10, 22],
+   "dash_to_axle_m": [0.4, 0.75],
+   "cowl_share": [0.25, 0.33],
+   "greenhouse_share": [0.62, 0.74],
+   "belt_share": [0.6, 0.68],
+   "side_glass_m": [0.42, 0.56],
+   "tire_height_share": [0.4, 0.46],
+   "front_overhang_share": [0.175, 0.215],
+   "door_plan_bow_mm": [8, 30],
+   "door_section_bow_mm": [25, 70],
+   "straight_top_share": [0, 0.15],
+   "ripples_vertical": [0, 0.2],
+   "ripples_lengthwise": [0, 2]
+  }
+ }
+}
